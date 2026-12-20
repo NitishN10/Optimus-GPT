@@ -1,25 +1,45 @@
-# Virtual environment
+
+# Virtual environments
 venv/
+.venv/
+env/
+ENV/
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
 # Dataset files
 datasets/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
 
 # Model checkpoints
 *.pth
 *.pt
 *.ckpt
 
-# Optimus-GPT datasets
-datasets/
+# Build and distribution files
+build/
+dist/
+*.egg-info/
 
-# Model files
-*.pth
-*.pt
-*.ckpt
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+tempCodeRunnerFile.py
+*.log
+.DS_Store
